@@ -1,78 +1,63 @@
-# Calculator 
 
-**Calculator** is a simple and beginner-friendly Python project designed to perform basic mathematical calculations.
+# Python Calculator
 
-The program allows users to enter two numbers and select an arithmetic operation. Based on the user's choice, it performs the calculation and displays the result.
+A simple command-line calculator built using Python to perform basic mathematical operations.
 
-This project was created to practice Python fundamentals such as conditional statements, functions, user input, and basic mathematical operations.
+## Features
 
-## ✨ Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- User input-based calculations
+- Simple menu-driven interface
 
-* ➕ Addition
-* ➖ Subtraction
-* ✖️ Multiplication
-* ➗ Division
-* 🔢 Supports calculations using user-provided numbers
-* 🔄 Allows multiple calculations during a single session
-* ⚠️ Handles basic invalid operations
-* 🚫 Prevents division by zero
-* 📋 Simple and easy-to-use menu
+## Tech Stack
 
-## 🛠️ Technologies Used
+- Python 3
+- Conditional Statements
+- Functions
+- Loops
 
-* **Python**
-* Variables and data types
-* Functions
-* `if-elif-else` statements
-* `while` loops
-* User input
-* Arithmetic operators
-* Basic error handling
+## Getting Started
 
-## ⚙️ How It Works
+### Prerequisites
 
-1. The program starts by displaying the available mathematical operations.
-2. The user enters the required numbers.
-3. The user selects an arithmetic operation.
-4. The program performs the selected calculation.
-5. The result is displayed on the screen.
-6. The user can choose to perform another calculation or exit the program.
+- Python 3.x installed
 
-## 🧮 Supported Operations
+### Run Locally
 
-| Operation      | Symbol |
-| -------------- | ------ |
-| Addition       | `+`    |
-| Subtraction    | `-`    |
-| Multiplication | `*`    |
-| Division       | `/`    |
+```bash
+git clone https://github.com/khandelwalpaarth/python-calculator.git
 
-## 🎯 What I Learned
+cd python-calculator
 
-While building this project, I practiced:
+python main.py
+```
 
-* Taking and processing user input
-* Using arithmetic operators
-* Creating reusable functions
-* Applying conditional statements
-* Using loops to repeat program operations
-* Handling basic errors and invalid inputs
-* Structuring a simple Python application
+## Learning Outcomes
 
-## 🚀 Future Improvements
+- Understanding arithmetic operations
+- Working with conditional statements
+- Implementing functions
+- Handling user input
+- Building command-line applications
 
-Possible improvements for future versions include:
+## Future Improvements
 
-* 🖥️ Building a graphical interface using Tkinter
-* 📐 Adding scientific calculator functions
-* 📊 Adding percentage and square-root operations
-* 🧮 Supporting more advanced mathematical expressions
-* ⌨️ Adding keyboard input support
-* 📝 Adding calculation history
-* 🎨 Improving the user interface
+- Scientific calculations
+- Calculation history
+- Improved input validation
+- Graphical user interface
 
-## 👨‍💻 Author
+## Author
 
 **Parth Khandelwal**
 
-This project is part of my Python learning journey, where I am building practical projects to strengthen my programming fundamentals and prepare for my BTech CSE (AI & ML) journey.
+B.Tech CSE (AI & ML) | Aspiring Software Engineer
+
+[GitHub Profile](https://github.com/khandelwalpaarth)
+
+---
+
+*Developed as a Python learning project.*
